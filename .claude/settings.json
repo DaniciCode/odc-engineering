@@ -48,7 +48,13 @@
       "mcp__outsystems__mentor_get_event",
       "mcp__outsystems__deploy_impact_status",
       "mcp__outsystems__extlib_download_status",
-      "mcp__outsystems__forge_install_status"
+      "mcp__outsystems__forge_install_status",
+      "Bash(node scripts/plan-status.mjs*)",
+      "PowerShell(node scripts/plan-status.mjs*)",
+      "Bash(node scripts/kb-verify.mjs*)",
+      "PowerShell(node scripts/kb-verify.mjs*)",
+      "Bash(hindsight kb search *)",
+      "PowerShell(hindsight kb search *)"
     ],
     "ask": [
       "mcp__outsystems__mentor_start_session",
@@ -87,6 +93,30 @@
       "Write(contexts/**/approval.json)",
       "Read(./.env)",
       "Read(./.env.*)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__outsystems__(mentor_prompt|app_revision_release|app_revision_set_commit_message|extlib_upload|extlib_publish|forge_install)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node .claude/hooks/require-frozen-plan.mjs",
+            "timeout": 15
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__hindsight__hindsight_ingest_document|mcp__hindsight__hindsight_capture_initiative|Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node .claude/hooks/scan-memory-writes.mjs",
+            "timeout": 15
+          }
+        ]
+      }
     ]
   }
 }
