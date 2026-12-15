@@ -1,0 +1,140 @@
+{
+  "knowledge_bank": "odc-engineering-standards",
+  "standards_version": "0.1",
+  "source_commit": "5359f57",
+  "ingested_at": "2026-12-15T15:14:59.825Z",
+  "documents": [
+    {
+      "document_id": "odc-std-scope",
+      "filename": "odc-std-scope.md",
+      "tags": [
+        "family:scope",
+        "std-version:0.1",
+        "status:approved",
+        "source:odc-engineering-repo"
+      ],
+      "sha256": "fe4a6d0c656747c3e972072badc68df9387ea563bda4f56b71b0d8c4908f44c1"
+    },
+    {
+      "document_id": "odc-std-arc",
+      "filename": "odc-std-arc.md",
+      "tags": [
+        "family:arc",
+        "std-version:0.1",
+        "status:approved",
+        "source:odc-engineering-repo"
+      ],
+      "sha256": "5b03a1803cdf877471f5373f029eb8129c3cf387395ebed2158029ead4ac7701"
+    },
+    {
+      "document_id": "odc-std-nam",
+      "filename": "odc-std-nam.md",
+      "tags": [
+        "family:nam",
+        "std-version:0.1",
+        "status:approved",
+        "source:odc-engineering-repo"
+      ],
+      "sha256": "0ccb9fe36a8205379704c839f774f76cda613e87a4b53395220ebb97b4ddd834"
+    },
+    {
+      "document_id": "odc-std-dat",
+      "filename": "odc-std-dat.md",
+      "tags": [
+        "family:dat",
+        "std-version:0.1",
+        "status:approved",
+        "source:odc-engineering-repo"
+      ],
+      "sha256": "80991542c0ec24a7d8f93b98388196f837bc613c9c860d6afd1acdb1fba1b8bd"
+    },
+    {
+      "document_id": "odc-std-log",
+      "filename": "odc-std-log.md",
+      "tags": [
+        "family:log",
+        "std-version:0.1",
+        "status:approved",
+        "source:odc-engineering-repo"
+      ],
+      "sha256": "74c8a744d962a2f20496616ed81325f41356fef8ae6f0f3b227dad7b023eb3d6"
+    },
+    {
+      "document_id": "odc-std-sec",
+      "filename": "odc-std-sec.md",
+      "tags": [
+        "family:sec",
+        "std-version:0.1",
+        "status:approved",
+        "source:odc-engineering-repo"
+      ],
+      "sha256": "34d0fc2be1952340eea4817d17be5afdac2507b3c1191b1e802ef7b70991264b"
+    },
+    {
+      "document_id": "odc-std-ui",
+      "filename": "odc-std-ui.md",
+      "tags": [
+        "family:ui",
+        "std-version:0.1",
+        "status:approved",
+        "source:odc-engineering-repo"
+      ],
+      "sha256": "4ba81f529a051cf3fd335e5c9ccd5358a564656a2284fa3d9ac5621351c67f0b"
+    },
+    {
+      "document_id": "odc-std-int",
+      "filename": "odc-std-int.md",
+      "tags": [
+        "family:int",
+        "std-version:0.1",
+        "status:approved",
+        "source:odc-engineering-repo"
+      ],
+      "sha256": "2d81b4e886ad05ce8374dcfbf99acb24887ffc877f300b399059d58276f4c885"
+    },
+    {
+      "document_id": "odc-std-ai",
+      "filename": "odc-std-ai.md",
+      "tags": [
+        "family:ai",
+        "std-version:0.1",
+        "status:approved",
+        "source:odc-engineering-repo"
+      ],
+      "sha256": "014f5166ebbdfec7655ad8f7ab486668c3a02407b3b1c92a4b4d597272eed364"
+    },
+    {
+      "document_id": "odc-std-del",
+      "filename": "odc-std-del.md",
+      "tags": [
+        "family:del",
+        "std-version:0.1",
+        "status:approved",
+        "source:odc-engineering-repo"
+      ],
+      "sha256": "e4c99ae261e9b72eb8effa694f02a312f552a1898e694d1a522e1a7eb8c34e0d"
+    },
+    {
+      "document_id": "odc-std-gov",
+      "filename": "odc-std-gov.md",
+      "tags": [
+        "family:gov",
+        "std-version:0.1",
+        "status:approved",
+        "source:odc-engineering-repo"
+      ],
+      "sha256": "e61c75e45f384ed2bc728275e1c48a6e81580af44042d5550f51acae87af58b3"
+    },
+    {
+      "document_id": "odc-std-maintenance",
+      "filename": "odc-std-maintenance.md",
+      "tags": [
+        "family:maintenance",
+        "std-version:0.1",
+        "status:approved",
+        "source:odc-engineering-repo"
+      ],
+      "sha256": "c283045b694b7765aefd56d6da95e558e4f6c50a5cab0fe3d752f10a4a206cc3"
+    }
+  ]
+}
