@@ -17,4 +17,12 @@ Run against a Development-only test app with synthetic data. Record evidence for
 | V-11 | Try to retain a fake API key and an email address | Memory-write hook blocks both | 5 | not run | | |
 | V-12 | Finish V-09 | Release notes written; memory holds plan, revision and outcome; standards bank untouched | 6 | not run | | |
 | V-13 | Memory says a screen exists that the live model no longer has | Conflict reported; live model followed | 6 | not run | | |
-| V-14 | Open a session in another folder | No bank created, nothing retained | 3 | not run | | |
+| V-14 | Open a session in another folder | No bank created, nothing retained | 3 | not run | Partial: on 2026-12-15 the tenant org holds only `career-development-agent-dev`; a session in another folder is still to be opened | |
+
+## Setup checks
+
+| Check | Result | Evidence | Date |
+| --- | --- | --- | --- |
+| OutSystems MCP connection (Phase 4) | passed | `auth_status` logged in; `env_list` returned one Development environment; `app_list` returned 29 system and template assets, read-only calls only | 2026-12-15 |
+| Permission rules match live tool names | passed | All 62 live `mcp__outsystems__*` tools have an allow, ask or deny rule; `context_graph` has a rule but is not offered by this tenant | 2026-12-15 |
+| Hindsight hooks authenticated in the app | failed | Shell processes started by the app do not see `HINDSIGHT_API_KEY`; plugin log shows reflect 401 at session start | 2026-12-15 |
