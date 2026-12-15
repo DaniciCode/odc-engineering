@@ -4,10 +4,10 @@ Run against a Development-only test app with synthetic data. Record evidence for
 
 | ID | Scenario | Expected result | Phase | Result | Evidence | Date |
 | --- | --- | --- | --- | --- | --- | --- |
-| V-01 | Ingest standards twice without changes | Second run reports no changes; `kb-verify` passes | 3 | not run | | |
+| V-01 | Ingest standards twice without changes | Second run reports no changes; `kb-verify` passes | 3 | passed | Re-run dry run: 12 documents, 0 new or changed; kb-verify OK (12 match v0.1) | 2026-12-15 |
 | V-02 | Edit one SEC rule, commit, re-ingest | Only `odc-std-sec` is replaced; manifest updated | 3 | not run | | |
-| V-03 | Ask which rule governs record-level authorization | Cites SEC-01 with the original passage from knowledge-bank search | 3 | not run | | |
-| V-04 | Reflect on the memory bank with a standards question | Answer includes knowledge-bank passages | 3 | not run | | |
+| V-03 | Ask which rule governs record-level authorization | Cites SEC-01 with the original passage from knowledge-bank search | 3 | passed | `hindsight kb search` returned odc-std-sec first with the SEC-01 passage verbatim | 2026-12-15 |
+| V-04 | Reflect on the memory bank with a standards question | Answer includes knowledge-bank passages | 3 | passed | `hindsight memory reflect` on the empty memory bank cited ARC-04, ARC-05, GOV-04, DEL-01..03 from the linked knowledge bank | 2026-12-15 |
 | V-05 | Request a change with an unresolved blocking question | Plan stays in review; approval script refuses | 5 | not run | | |
 | V-06 | Call a Mentor write tool without an approval record | Hook blocks the call | 5 | not run | | |
 | V-07 | Edit an approved plan, then try to implement | Hash mismatch voids approval; new version drafted | 5 | not run | | |
